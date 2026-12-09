@@ -1,0 +1,10 @@
+id;nom;longueur;etat;dureeTrajet;type;detailRemontee;capaciteHoraire;depart;arrivee
+R1;Telecabine Transarc 1;1950;ouvert;6.5;Telecabine;10;2600;P1;P3
+R2;Telecabine Transarc 2;1400;ouvert;5.0;Telecabine;10;2600;P3;P4
+R3;Telecabine Varet;2100;ouvert;7.0;Telecabine;16;2400;P5;P9
+R4;Telepherique Aiguille Rouge;1800;ouvert;5.5;Telecabine;70;1100;P9;P6
+R5;Telesiege Cachette;1900;ouvert;7.5;Telesiege;6;2400;P2;P3
+R6;Telesiege Bois de l'Ours;1600;ouvert;6.5;Telesiege;6;2200;P5;P4
+R7;Telesiege Peisey;2200;ouvert;8.0;Telesiege;6;2400;P8;P3
+R8;Telesiege Plan des Violettes;2300;ouvert;9.0;Telesiege;4;1500;P7;P5
+R9;Teleski Comborciere;850;ouvert;4.5;Teleski;110;850;P2;P1
