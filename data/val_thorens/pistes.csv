@@ -1,0 +1,12 @@
+identifiant;nom;longueur;etat;niveauPiste;depart;arrivee
+S1;Combe de Caron;3800;ouvert;noir;P4;P7
+S2;Col de l'Audzin;2900;ouvert;rouge;P4;P5
+S3;Boismint;2400;ouvert;bleu;P5;P2
+S4;Glacier de Peclet;2600;ouvert;rouge;P3;P6
+S5;Tete Ronde;2100;ouvert;bleu;P6;P1
+S6;Le Fond;1800;ouvert;vert;P9;P1
+S7;Pluviometre;2500;ouvert;bleu;P8;P9
+S8;Lac Blanc;2200;ouvert;rouge;P3;P9
+S9;Plan de l'Eau;1950;ouvert;vert;P2;P7
+S10;Combe de Thorens;1400;ouvert;vert;P1;P2
+S11;Les Cristaux;2400;ferme;noir;P4;P6
