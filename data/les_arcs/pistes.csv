@@ -1,0 +1,12 @@
+identifiant;nom;longueur;etat;niveauPiste;depart;arrivee
+S1;Aiguille Rouge;7000;ouvert;noir;P6;P7
+S2;Glacier du Varet;2400;ouvert;rouge;P6;P9
+S3;Arandeliere;2600;ouvert;rouge;P9;P5
+S4;Grand Col;2100;ouvert;bleu;P4;P5
+S5;Vallon de l'Arc;2800;ouvert;bleu;P4;P3
+S6;Belvedere;2300;ouvert;vert;P3;P1
+S7;Mont Blanc;1900;ouvert;vert;P3;P2
+S8;Foret de Peisey;2100;ouvert;bleu;P1;P8
+S9;Retour Villaroger;1600;ouvert;rouge;P5;P7
+S10;Liaison 1600;1200;ouvert;vert;P1;P2
+S11;La Cachette;1500;ferme;rouge;P3;P8
