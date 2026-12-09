@@ -1,0 +1,9 @@
+id;nom;longueur;etat;dureeTrajet;type;detailRemontee;capaciteHoraire;depart;arrivee
+R1;Funiculaire Grande Motte;3450;ouvert;7.0;Telecabine;200;3000;P1;P3
+R2;Telepherique Grande Motte;1900;ouvert;5.5;Telecabine;110;1500;P3;P4
+R3;Telecabine Toviere;2100;ouvert;7.5;Telecabine;10;2800;P2;P5
+R4;Telesiege Tichot;1650;ouvert;6.0;Telesiege;6;2600;P1;P9
+R5;Funival La Daille;2300;ouvert;5.0;Telecabine;220;2900;P8;P6
+R6;Telepherique Olympique;2200;ouvert;6.5;Telecabine;30;2600;P7;P6
+R7;Telesiege Tommeuses;1800;ouvert;7.0;Telesiege;6;2400;P9;P5
+R8;Teleski Bollin;750;ouvert;4.0;Teleski;115;900;P2;P1
