@@ -1,0 +1,13 @@
+identifiant;nom;longueur;etat;niveauPiste;depart;arrivee
+S1;La Sarenne;16000;ouvert;noir;P5;P10
+S2;Le Tunnel;3200;ouvert;noir;P5;P4
+S3;Le Glacier;2800;ouvert;rouge;P5;P8
+S4;Les Rousses;3600;ouvert;rouge;P4;P3
+S5;Les Chamois;2400;ouvert;bleu;P3;P1
+S6;Boulevard des Marmottes;1900;ouvert;vert;P7;P1
+S7;Signal Bleu;1750;ouvert;bleu;P6;P2
+S8;Petite Sure;2600;ouvert;bleu;P6;P9
+S9;Macle;2500;ouvert;rouge;P8;P7
+S10;Liaison Bergers;1100;ouvert;vert;P1;P2
+S11;Lac Blanc;2100;ouvert;bleu;P4;P7
+S12;Les Balcons;1400;ouvert;vert;P3;P2
