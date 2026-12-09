@@ -1,0 +1,9 @@
+id;nom;longueur;etat;dureeTrajet;type;detailRemontee;capaciteHoraire;depart;arrivee
+R1;Funitel de Peclet;2900;ouvert;9.0;Telecabine;30;3200;P1;P3
+R2;Telepherique Cime Caron;3200;ouvert;8.5;Telecabine;150;1800;P2;P4
+R3;Telesiege Boismint;2100;ouvert;7.5;Telesiege;6;2600;P2;P5
+R4;Telesiege Plan de l'Eau;2350;ouvert;8.0;Telesiege;6;2400;P7;P2
+R5;Telesiege Moraine;1700;ouvert;6.0;Telesiege;6;2800;P1;P9
+R6;Telesiege Col;1650;ouvert;6.5;Telesiege;4;1900;P9;P8
+R7;Telesiege Cascades;1200;ouvert;5.0;Telesiege;4;2000;P1;P6
+R8;Teleski Plateau;650;ouvert;3.5;Teleski;110;900;P2;P1
