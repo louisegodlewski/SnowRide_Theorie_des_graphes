@@ -1,0 +1,10 @@
+id;nom;longueur;etat;dureeTrajet;type;detailRemontee;capaciteHoraire;depart;arrivee
+R1;DMC Grandes Rousses 1;1850;ouvert;6.5;Telecabine;24;3000;P2;P3
+R2;DMC Grandes Rousses 2;2100;ouvert;7.5;Telecabine;24;3000;P3;P4
+R3;Telepherique Pic Blanc;2350;ouvert;8.0;Telecabine;60;1400;P4;P5
+R4;Telesiege Signal;1250;ouvert;5.5;Telesiege;4;1800;P2;P6
+R5;Telesiege Marmottes 1;1600;ouvert;6.0;Telesiege;6;2600;P1;P7
+R6;Telesiege Marmottes 2;1750;ouvert;7.0;Telesiege;6;2400;P7;P8
+R7;Telesiege Le Villarais;1950;ouvert;8.5;Telesiege;4;1600;P9;P6
+R8;Telesiege Chalvet;2400;ouvert;10.0;Telesiege;4;1500;P10;P1
+R9;Teleski des Jeux;700;ouvert;4.0;Teleski;115;850;P2;P1
