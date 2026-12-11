@@ -2,7 +2,7 @@ package fr.ece.snowride.modele;
 
 /**
  * Classe qui stocke les resultats de l'analyse de capacite et de saturation d'une remontee mecanique.
- * Analyse les goulots d'etranglements
+ * Indique si c'est un goulot d'etranglement
  */
 public class IndicateurRemontee {
     // attribut constant
