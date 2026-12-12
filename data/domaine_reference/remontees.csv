@@ -1,0 +1,5 @@
+id;nom;longueur;etat;dureeTrajet;type;detailRemontee;capaciteHoraire;depart;arrivee
+R1;Telecabine du Village;1600;ouvert;7.0;Telecabine;8;2400;P1;P2
+R2;Telesiege des Cretes;2000;ouvert;10.0;Telesiege;4;2000;P2;P3
+R3;Teleski du Lac;800;ouvert;5.0;Teleski;110;900;P1;P4
+R4;Telesiege du Col;1500;ouvert;8.0;Telesiege;6;1800;P2;P5
