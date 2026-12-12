@@ -1,0 +1,10 @@
+identifiant;nom;longueur;etat;niveauPiste;depart;arrivee
+S1;Les Marmottes;1800;ouvert;vert;P2;P1
+S2;Le Grand Pic;2200;ouvert;rouge;P3;P2
+S3;La Verticale;3500;ouvert;noir;P3;P1
+S4;Le Lac;900;ouvert;bleu;P2;P4
+S5;Retour du Lac;1300;ouvert;vert;P4;P1
+S6;La Crete;700;ouvert;bleu;P3;P5
+S7;Le Vallon;1500;ouvert;bleu;P5;P6
+S8;Sortie Vallon;2000;ouvert;vert;P6;P1
+S9;Marmottes bis;2100;ouvert;bleu;P2;P1
